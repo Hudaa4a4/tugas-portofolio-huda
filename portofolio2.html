@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Saya</title>
+
+<style>
+    body { font-family: Arial, sans-serif; margin: 0; background:#f5f5f5; }
+    nav { background:#333; padding:10px; text-align:center; }
+    nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+    nav a:hover { color:#ffcc00; }
+
+    section { padding:40px; max-width:850px; margin:auto; }
+    h1 { margin-top:0; }
+
+    /* Gambar Home */
+    .home-container {
+        display:flex;
+        align-items:center;
+        gap:25px;
+        flex-wrap:wrap;
+    }
+    .home-container img {
+        width:180px;
+        border-radius:10px;
+    }
+
+    .gallery img { width:30%; margin:5px; border-radius:5px; }
+    .portfolio-item { background:white; padding:15px; margin-bottom:10px; border-radius:5px; }
+
+    form input, form textarea {
+        width:100%; padding:10px; margin-bottom:10px; border:1px solid #ccc;
+        border-radius:5px;
+    }
+
+    button {
+        padding:10px 20px; background:#333; color:white; border:none; cursor:pointer; border-radius:5px;
+    }
+    button:hover { background:#555; }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact Me</a>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+    <div class="home-container">
+        <img src=hudaa.jpg>
+
+        <div>
+            <h1>Selamat Datang!</h1>
+            <p>Halo! Saya <b>Miftahul Huda</b>, seorang pelajar.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>About Me</h1>
+    <p>
+        Saya adalah seorang pelajar yang fokus pada pembuatan website cepat, responsif, dan mudah digunakan.
+        Saya senang belajar teknologi baru dan membuat proyek yang bermanfaat.
+    </p>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+    <h1>Portfolio</h1>
+
+    <div class="portfolio-item">
+        <h3>coming soon</h3>
+        <p></p>
+    </div>
+
+    <div class="portfolio-item">
+        <h3>coming soon</h3>
+        <p></p>
+    </div>
+
+    <div class="portfolio-item">
+        <h3>coming soon</h3>
+        <p></p>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h1>Gallery</h1>
+    <div class="gallery">
+        <img src="https://via.placeholder.com/300" alt="">
+        <img src="https://via.placeholder.com/300" alt="">
+        <img src="https://via.placeholder.com/300" alt="">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+      <h2>Kontak</h2>
+        <p>Email: hulm59617@gmail.com</p>
+        <p>Github: Hudaa4a4</p>
+        <p>Instagram: hudaaaaa1o</p>
+    <h1>Contact Me</h1>
+    <form>
+        <input type="text" placeholder="Nama" required>
+        <input type="email" placeholder="Email" required>
+        <textarea rows="5" placeholder="Pesan Anda..." required></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+</body>
+</html>
